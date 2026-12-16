@@ -1,1 +1,1 @@
-module.exports = count => "items";
+module.exports = count => count + " item";
